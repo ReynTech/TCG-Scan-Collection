@@ -1,4 +1,5 @@
-  <img width="512" height="512" alt="icon" src="https://github.com/user-attachments/assets/56805cb9-ed9c-4437-b69c-3cf4500a8c61" />
+<p align="center">
+<img width="512" height="512" alt="icon" src="https://github.com/user-attachments/assets/56805cb9-ed9c-4437-b69c-3cf4500a8c61" />
 <h1 align="center">TCG Scan Collection</h1>
 
 <p align="center">
