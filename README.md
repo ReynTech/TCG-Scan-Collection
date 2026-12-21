@@ -40,9 +40,15 @@ Não precisa instalar o Python nem mais nada.
 
 ## Requisitos
 
-- Windows 10 ou 11 (64 bits)
-- Webcam, ou o celular usado como webcam
-- Internet para baixar as bibliotecas, buscar online e receber atualizações
+| | Mínimo | Recomendado |
+|---|---|---|
+| **Sistema** | Windows 10 ou 11 (64 bits) | Windows 11 |
+| **Memória (RAM)** | 4 GB | 8 GB |
+| **Espaço em disco** | 1 GB livre | 2 GB livres |
+| **Câmera** | Webcam 720p, ou o celular usado como webcam | Webcam 1080p com foco automático |
+| **Internet** | Para baixar o app, as bibliotecas e os preços | — |
+
+O app ocupa cerca de 550 MB depois de extraído. A biblioteca do Magic usa mais uns 80 MB, e as imagens das cartas ficam num cache de até 1 GB, que dá para ajustar.
 
 ## Já usa uma versão anterior?
 
