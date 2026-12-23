@@ -73,7 +73,7 @@ Encontrou um problema? Na tela **Sobre**, clique em **Enviar diagnóstico…** e
 
 ## Aviso legal
 
-O TCG Scan Collection é um projeto independente da **ReynTech** e **não é afiliado, patrocinado nem aprovado** pela Wizards of the Coast/Hasbro, Konami, Nintendo/Creatures/GAME FREAK/The Pokémon Company, Scryfall, YGOPRODeck ou Pokémon TCG API.
+O TCG Scan Collection é um projeto independente da **ReynTech** e **não é afiliado, patrocinado nem aprovado** pela Wizards of the Coast/Hasbro, Konami, Nintendo/Creatures/GAME FREAK/The Pokémon Company, Scryfall, YGOPRODeck ou TCGdex.
 
 Magic: The Gathering, Yu-Gi-Oh! e Pokémon são marcas dos seus respectivos donos. As imagens das cartas não vêm dentro do app: elas são exibidas a partir dos serviços públicos desses catálogos. Os preços são só uma referência.
 
