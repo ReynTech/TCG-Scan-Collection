@@ -1,5 +1,7 @@
 <p align="center">
-<img width="200" alt="icon" src="https://github.com/user-attachments/assets/56805cb9-ed9c-4437-b69c-3cf4500a8c61" />
+  <img width="200" alt="Ícone do TCG Scan Collection" src="https://github.com/user-attachments/assets/56805cb9-ed9c-4437-b69c-3cf4500a8c61" />
+</p>
+
 <h1 align="center">TCG Scan Collection</h1>
 
 <p align="center">
@@ -20,19 +22,24 @@
 - **Entende cartas em português:** a lista mostra o nome em inglês e registra que a sua cópia é em PT.
 - **Não duplica sem querer:** a mesma carta seguida não entra de novo. Para contar mais cópias, use o **+1**.
 - **Bip quando a carta entra na lista,** para escanear uma pilha sem olhar para a tela (dá para desligar).
-- **Listas da coleção:** salve, edite as quantidades e organize suas cartas por lista.
-- **Preços em dólar** (referência do Scryfall/TCGplayer), inclusive para cartas em português.
+- **Listas com capa e valor total:** cada lista mostra a miniatura de uma carta e quanto ela vale.
+- **Preços em dólar ou em real:** a referência é o preço em dólar das fontes de cada jogo, e o real é convertido pela cotação do dia.
+- **Cartas foil:** marque com um clique. No Magic, o preço muda para o da versão foil.
+- **Backup em um arquivo:** salve e restaure todas as suas listas quando quiser.
 - **Exporta** em texto (decklist, `3 Island`), CSV, JSON e no formato do Moxfield.
 - **Funciona offline:** com a biblioteca do jogo baixada, o app encontra as cartas sem internet.
 - **Usa o celular como webcam:** escolha a câmera nas configurações (DroidCam, Iriun, Camo ou o Vincular ao Celular do Windows).
-- **Atualiza sozinho:** o app avisa quando sai uma versão nova e atualiza pela tela **Sobre**, sem apagar as suas listas.
+- **Em português e inglês.**
+- **Avisa quando sai uma versão nova:** atualize pela tela **Sobre**, sem perder as suas listas.
 
 ## Como instalar
 
-1. Baixe o arquivo `TCGScanCollection-vX.Y.Z-portatil.zip` na página de [lançamentos](https://github.com/ReynTech/TCG-Scan-Collection/releases/latest).
-2. Clique com o botão direito no ZIP e escolha **Extrair tudo**. Não abra o app direto de dentro do ZIP.
-3. Abra o `TCGScanCollection.exe`.
-4. Na primeira abertura, aceite os Termos de uso e escolha o jogo.
+Na página de [lançamentos](https://github.com/ReynTech/TCG-Scan-Collection/releases/latest), baixe **um** dos dois arquivos:
+
+- **Instalador (recomendado):** `TCGScanCollection-vX.Y.Z-instalador.exe`. Abra e siga os passos. Não precisa de senha de administrador.
+- **Portátil:** `TCGScanCollection-vX.Y.Z-portatil.zip`. Clique com o botão direito, escolha **Extrair tudo** e abra o `TCGScanCollection.exe`. Não abra o app direto de dentro do ZIP.
+
+Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e depois em **Executar assim mesmo**.
 
 Não precisa instalar o Python nem mais nada.
 
@@ -48,15 +55,21 @@ Não precisa instalar o Python nem mais nada.
 | **Câmera** | Webcam 720p, ou o celular usado como webcam | Webcam 1080p com foco automático |
 | **Internet** | Para baixar o app, as bibliotecas e os preços | — |
 
-O app ocupa cerca de 550 MB depois de extraído. A biblioteca do Magic usa mais uns 80 MB, e as imagens das cartas ficam num cache de até 1 GB, que dá para ajustar.
+O app ocupa cerca de 550 MB depois de instalado. A biblioteca do Magic usa mais uns 80 MB, e as imagens das cartas ficam num cache de até 1 GB, que dá para ajustar.
 
 ## Já usa uma versão anterior?
 
-Use o **Atualizar agora** na tela **Sobre**. Se baixar a versão nova numa pasta separada, o app oferece trazer as suas listas, bibliotecas e configurações da versão antiga na primeira abertura.
+Use o **Atualizar agora** na tela **Sobre**. As suas listas continuam lá.
+
+Para passar da versão portátil para a instalada, abra o instalador e aceite trazer os dados na primeira abertura. Se o app não encontrar a pasta antiga sozinho, clique em **⚙ Configurações** na tela inicial e use **Importar dados de outra pasta…**.
 
 ## Versão Android
 
 Uma versão para celular está em desenvolvimento. A prévia fica em [TCG-Scan-Collection-Android](https://github.com/ReynTech/TCG-Scan-Collection-Android).
+
+## Suporte
+
+Encontrou um problema? Na tela **Sobre**, clique em **Enviar diagnóstico…** e mande o arquivo para **reyntechsuporte@gmail.com**, com um print e o nome da carta. Suas listas não vão junto.
 
 ## Aviso legal
 
